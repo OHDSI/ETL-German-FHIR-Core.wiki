@@ -4,7 +4,7 @@
 
 The SQL script is loaded at the very end of the job, so that the information whether a diagnosis is primary or secondary could be added to `CONDITION_OCCURRENCE`, `PROCEDURE_OCCURRENCE`, `MEASUREMENT` and `OBSERVATION` in OMOP.
 
-:information_source: The associated SQL script in the ETL process is currently commented out and is undergoing a refactoring due to performance issues.
+⚠️ The associated SQL script in the ETL process is currently commented out and is undergoing a refactoring due to performance issues. :warning:
 
 # Example
 
