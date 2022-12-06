@@ -1,0 +1,1 @@
+:information_source: Some tables in OMOP are imported or updated using SQL scripts. The post processing is executed after all FHIR resources from the FHIR Gateway have been processed.
