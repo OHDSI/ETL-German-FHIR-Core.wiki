@@ -13,6 +13,11 @@
    - [Medication](Medication)
    - [Medication Administration](Medication-Administration)
    - [Medication Statement](Medication-Statement)
+- [Observation](Observation)
+- [Procedure](Procedure)
+- [Immunization](Immunization)
+- [Diagnostic Report](Diagnostic-Report)
+- [Consent](Consent)
 
 ---
 
