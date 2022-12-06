@@ -19,6 +19,7 @@ in cds_cdm schema
 - FACT_RELATIONSHIP
 - PROCEDURE_OCCURRENCE
 - DRUG_EXPOSURE
+- DEVICE_EXPOSURE
 
 in cds_etl_helper schema
 - MEDICATION_ID_MAP
