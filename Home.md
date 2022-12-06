@@ -1,4 +1,3 @@
-# FHIR-to-OMOP ETL Job
 The ETL job FHIR-to-OMOP enables the transformation of German real-world data in FHIR format to OMOP CDM.
 
 The ETL job is compatible with: 
