@@ -1,4 +1,4 @@
-## Encounter (supply case/administrative case) Mapping
+# Encounter (supply case/administrative case) Mapping
 
 ![fhir-to-omop-Supply case_administrative case](https://user-images.githubusercontent.com/111486373/205868641-14e50571-1972-4693-b84b-9f66c1e60484.png)
 
