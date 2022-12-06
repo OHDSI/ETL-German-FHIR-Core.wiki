@@ -121,16 +121,3 @@ For more details please see [Condition](Condition Mapping).
 
 </details>
 </p>
-
-<p>
-<details>
-<summary>Q: What should I do, if I want to execute an older version of the ETL-process?</summary>
-
-Change the value in the following line in `.env` file with the desired version:
-
-```
-IMAGE_TAG=v1.16.1
-```
-
-</details>
-</p>
