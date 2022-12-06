@@ -13,5 +13,3 @@
 - [Q&A](Q&A)
 
 ---
-
-[View all pages](pages)
