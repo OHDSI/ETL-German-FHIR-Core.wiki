@@ -118,7 +118,7 @@ volumes:
 <summary>Q: Why do I have more condition data in OMOP CDM than in FHIR?</summary>
 
 This is because the ICD10GM codes can be mapped to four different domains in OMOP CDM.
-For more details please see [Condition](Condition Mapping).
+For more details please see [Condition](Condition).
 
 </details>
 </p>
