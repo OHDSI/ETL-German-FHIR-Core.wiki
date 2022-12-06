@@ -5,6 +5,9 @@
 ### [Mappings](Mappings)
 
 - [Patient](Patient)
+- Encounter
+   - [Supply case and administrative case](Supply case and administrative case Mapping)
+   - [Department case](Department case Mapping)
 
 ---
 
