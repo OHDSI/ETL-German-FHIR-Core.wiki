@@ -6,7 +6,7 @@
 - [Bulk Load](Bulk-Load)
 - [Incremental Load](Incremental-Load)
 - [Post Processing](Post-Process)
-   - [OBSERVATION_PERIOD](Observation_Period-Mapping)
+   - [OBSERVATION_PERIOD](OBSERVATION_PERIOD)
    - [Primary and secondary diagnosis](Primary-and-secondary-diagnosis)
    - [Diagnosis rank](Diagnosis-rank)
    - [Diagnosis use](Diagnosis-use)
