@@ -1,4 +1,4 @@
-## Mapping for Patient
+## Patient Mapping
 
 ![fhir-to-omop-Patient](https://user-images.githubusercontent.com/111486373/205866173-eb3ac7ee-da67-416d-95dc-9a2d70c7a3a5.jpg)
 
