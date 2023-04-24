@@ -9,7 +9,7 @@ The table `post_process_map` represents a cache of clinical data extracted from 
 
 | Column| description | example |
 | :------: | :------: | :------: |
-| data_id | This id is generated for record automatically. | 1 |
+| data_id | This id is generated for each record automatically. | 1 |
 | type | Type of the FHIR resource | CONDITION|
 | data_one | To be transformed data | I63.1:Condition |
 | data_two | To be transformed data |G46.4*:Condition |
@@ -22,6 +22,15 @@ The table is filled during the ETL process. The data in the table is subsequentl
 
 **medication_id_map**
 
+The content of FHIR medication resources is not directly used to fill an already existing table in OMOP CDM. The reason for this is that the drug_strength table is already filled with the vocabulary for medications. However, the MedicationMapper is used to obtain information about the ATC code of an administered medication. Therefore a new table called `medication_id_map` is created. This table contains the mapping between the fhir_logical_id and fhir_identifier of a FHIR medication resource and the ATC code of the medication. The following table describes the columns of the medication_id_map in more detail:
+
+| Column| description | example |
+| :------: | :------: | :------: |
+| fhir_omop_id | This id is generated for each record automatically. | 1 |
+| type | Type of the FHIR Medication resource | MEDICATION|
+|fhir_logical_id| Logical id of the FHIR Medication resource| med-123|
+|fhir_identifier| Identifier of the FHIR Medication resource| med-123 |
+|atc| ATC code extracted from the FHIR Medication resource | N02BH10 |
 
 
 ## **Materialized Views**
