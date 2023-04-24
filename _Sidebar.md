@@ -5,7 +5,7 @@
 ### Load Data
 - [Bulk Load](Bulk-Load)
 - [Incremental Load](Incremental-Load)
-- [ETL helper schema](ETL helper schema)
+- [ETL helper schema](ETL-helper-schema)
 - [Post Processing](Post-Process)
    - [OBSERVATION_PERIOD](OBSERVATION_PERIOD)
    - [Primary and secondary diagnosis](Primary-and-secondary-diagnosis)
