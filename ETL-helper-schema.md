@@ -34,8 +34,16 @@ The content of FHIR medication resources is not directly used to fill an already
 
 
 ## **Materialized Views**
+The materialized views facilitate the mappings from non-standard-concepts to standard-concepts in the concept_relationship table (relationship_id = ‘Maps to’). By using the materialized views we reduce the lookup complexity and the associated impact of the ETL performance. 
+
 **icd_snomed_domain_lookup**
+
+The `icd_snomed_domain_lookup` view contains the mapping of non-standard ICD10GM codes (International Classification of Diseases, Tenth Revision, German Edition) to standard SNOMED codes. 
 
 **snomed_race_standard_lookup**
 
+The `snomed_race_standard_lookup` view contains the mapping of non-standard ethnic groups codes (SNOMED) (FHIR ValueSet = https://simplifier.net/packages/de.gecco/1.0.5/files/415363) to standard Race codes.
+
 **snomed_vaccine_standard_lookup**
+
+The `snomed_vaccine_standard_lookup` view contains the mapping of non-standard vaccine codes (SNOMED) (FHIR ValueSet = https://simplifier.net/packages/de.gecco/1.0.5/files/415198) to standard RxNorm codes.
